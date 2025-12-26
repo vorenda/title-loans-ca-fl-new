@@ -1,0 +1,28 @@
+{
+  "serviceNiche": "Title Loans",
+  "totalStates": 50,
+  "statesResearched": 2,
+  "generatedAt": "2025-01-26T00:00:00Z",
+  "states": {
+    "CA": {
+      "name": "California",
+      "isLegal": true,
+      "maxAPR": "30%",
+      "strictnessLevel": "strict",
+      "file": "/state-compliance/CA.json"
+    },
+    "FL": {
+      "name": "Florida",
+      "isLegal": true,
+      "maxAPR": "30% (tiered)",
+      "strictnessLevel": "moderate",
+      "file": "/state-compliance/FL.json"
+    }
+  },
+  "statesByStrictness": {
+    "permissive": [],
+    "moderate": ["FL"],
+    "strict": ["CA"],
+    "prohibited": []
+  }
+}

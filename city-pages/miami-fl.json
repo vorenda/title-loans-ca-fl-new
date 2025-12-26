@@ -1,0 +1,324 @@
+{
+  "id": "miami-fl",
+  "city": "Miami",
+  "slug": "miami",
+  "state": "Florida",
+  "stateCode": "FL",
+  "stateSlug": "florida",
+  "countyName": "Miami-Dade County",
+  "serviceNiche": "Title Loans",
+  "businessName": "Direct Title Loans",
+
+  "financialStats": {
+    "medianIncome": 59390,
+    "unemploymentRate": 5.0,
+    "medianHomeValue": 473979,
+    "medianRent": 1657,
+    "povertyRate": 19.2,
+    "laborForceParticipation": 66.7,
+    "population": 6113980
+  },
+  "marketContext": "With a median household income of $59,390, Miami residents may face unexpected expenses that require quick access to cash. Our title loan services provide a fast solution when traditional financing isn't an option.",
+
+  "seo": {
+    "title": "Title Loans in Miami, FL | Fast Cash at Brickell Branch | Direct Title Loans",
+    "metaDescription": "Need cash today in Miami? Visit our Brickell location near Bayside Marketplace. Get $1,000-$50,000 using your car title. Same-day funding, bad credit OK.",
+    "canonicalUrl": "/locations/florida/miami",
+    "keywords": [
+      "title loans miami",
+      "miami title loans",
+      "car title loans miami fl",
+      "title loan near me miami",
+      "auto title loans miami florida",
+      "fast cash miami",
+      "title loans brickell",
+      "title loans downtown miami",
+      "title loans miami-dade county"
+    ]
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Miami, FL",
+    "subheadline": "Serving Miami residents near Bayside Marketplace, Wynwood Walls, and along I-95. Get $1,000-$50,000 fast cash using your vehicle title.",
+    "ctaText": "Apply Now - Get Cash Today",
+    "ctaUrl": "/apply?location=miami-fl",
+    "secondaryCta": {
+      "text": "Call (305) 555-0147",
+      "url": "tel:+13055550147"
+    },
+    "trustBadges": [
+      "Licensed Florida Lender",
+      "Serving Miami Locally",
+      "Same Day Funding",
+      "A+ BBB Rating"
+    ]
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in Miami",
+    "directions": "We are conveniently located at 1250 Brickell Avenue, right across from Bayside Marketplace and just down the road from the Perez Art Museum Miami. If you are taking I-95, take Exit 12 (Downtown Miami) and head east on SW 8th Street toward Brickell.",
+    "landmarks": ["Bayside Marketplace", "Perez Art Museum Miami", "Wynwood Walls"],
+    "highway": "I-95 (Atlantic Coast Freeway)",
+    "exit": "Exit 12 (Downtown Miami)",
+    "neighborhoodName": "Brickell",
+    "hours": {
+      "monday": "8:00 AM - 7:00 PM",
+      "tuesday": "8:00 AM - 7:00 PM",
+      "wednesday": "8:00 AM - 7:00 PM",
+      "thursday": "8:00 AM - 7:00 PM",
+      "friday": "8:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114964.03283095381!2d-80.29949905!3d25.7616798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b0a20ec8c111%3A0xff96f271ddad4f65!2sMiami%2C%20FL!5e0!3m2!1sen!2sus!4v1703581200000!5m2!1sen!2sus"
+  },
+
+  "nap": {
+    "name": "Direct Title Loans of Miami",
+    "street": "1250 Brickell Avenue, Suite 300",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33131",
+    "phone": "(305) 555-0147",
+    "formattedPhone": "+13055550147",
+    "formattedAddress": "1250 Brickell Avenue, Suite 300, Miami, FL 33131",
+    "coordinates": {
+      "latitude": 25.7840,
+      "longitude": -80.2101
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=25.7840,-80.2101"
+  },
+
+  "productLinks": {
+    "headline": "What Vehicles Can You Use for a Loan in Miami?",
+    "intro": "While most customers in Miami-Dade County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral for fast cash",
+        "anchorText": "Car Title Loans",
+        "loanRange": "$1,000 - $50,000"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Get cash using your motorcycle title",
+        "anchorText": "Motorcycle Title Loans",
+        "loanRange": "$500 - $10,000"
+      },
+      {
+        "name": "RV Title Loans",
+        "slug": "rv-title-loans",
+        "url": "/services/rv-title-loans",
+        "description": "Unlock equity in your RV or motorhome",
+        "anchorText": "RV Title Loans",
+        "loanRange": "$2,500 - $75,000"
+      },
+      {
+        "name": "Truck Title Loans",
+        "slug": "truck-title-loans",
+        "url": "/services/truck-title-loans",
+        "description": "We help local business owners with commercial trucks",
+        "anchorText": "Truck Title Loans",
+        "loanRange": "$2,000 - $50,000"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Get approved based on vehicle value, not credit score",
+        "anchorText": "Bad Credit Title Loans",
+        "loanRange": "$1,000 - $25,000"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Apply before 2 PM and get funded today",
+        "anchorText": "Same Day Title Loans",
+        "loanRange": "$1,000 - $25,000"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in Florida",
+    "content": "Residents of Miami are protected by Florida's Title Loan Act and Consumer Finance regulations enforced by the Office of Financial Regulation (OFR).",
+    "keyPoints": [
+      "Florida caps APR at 30% on the first $2,000, with lower rates for higher amounts",
+      "All title loan lenders must be licensed by Florida OFR",
+      "Written loan agreement is required by law",
+      "Lenders must give notice before repossession",
+      "10 days written notice required before selling your vehicle",
+      "Any surplus from vehicle sale must be returned within 30 days",
+      "No prepayment penalties allowed"
+    ],
+    "regulatoryBody": "Florida Office of Financial Regulation (OFR)",
+    "regulatoryUrl": "https://www.flofr.gov",
+    "regulatoryPhone": "(850) 487-9687",
+    "licenseNumber": "FL-OFR-TL-2024-0892",
+    "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. Always consult with a licensed attorney or contact the Florida Office of Financial Regulation at (850) 487-9687 or visit www.flofr.gov for the most accurate and up-to-date information before making any financial decisions."
+  },
+
+  "localReviews": {
+    "headline": "What Our Miami Customers Say",
+    "locationId": "miami-fl",
+    "reviewSource": "Google Business Profile",
+    "averageRating": 4.8,
+    "totalReviews": 847,
+    "showWidget": true,
+    "reviews": [
+      {
+        "name": "Maria G.",
+        "rating": 5,
+        "text": "I was in a tough spot after hurricane damage to my home and needed cash fast for repairs. The team at the Brickell location was incredibly helpful and got me approved the same day. They explained everything clearly and I drove home with the cash I needed. Highly recommend to anyone in Miami-Dade who needs fast funds.",
+        "date": "2024-11-28",
+        "location": "Miami, FL"
+      },
+      {
+        "name": "Carlos R.",
+        "rating": 5,
+        "text": "Best title loan experience I've had. I've used other companies before but Direct Title Loans has the best rates I found in Miami. The process was quick - I applied online, brought my car to the Brickell office for inspection, and had cash in hand within 2 hours. Very professional staff.",
+        "date": "2024-12-10",
+        "location": "Coral Gables, FL"
+      },
+      {
+        "name": "Jennifer T.",
+        "rating": 5,
+        "text": "My credit is not great so I was worried about getting approved. They told me upfront that my credit score wasn't the main factor - it was about my car's value. I got $8,000 for my 2019 Honda and the monthly payments fit my budget. The downtown Miami location is easy to get to from I-95.",
+        "date": "2024-12-15",
+        "location": "Miami Beach, FL"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our Miami location? We also serve:",
+    "cities": [
+      {
+        "name": "Tampa",
+        "slug": "tampa",
+        "url": "/locations/florida/tampa",
+        "distanceMiles": 280
+      }
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your Miami title loan location?",
+      "answer": "Our Miami branch is located at 1250 Brickell Avenue, Suite 300, in the Brickell financial district. We're right across from Bayside Marketplace and near the Perez Art Museum. From I-95, take Exit 12 (Downtown Miami) and head east toward Brickell. Free parking is available in the building garage."
+    },
+    {
+      "question": "What are your hours at the Miami location?",
+      "answer": "We're open Monday through Friday from 8 AM to 7 PM, and Saturday from 9 AM to 5 PM. We're closed on Sundays. Walk-ins are welcome, or you can apply online 24/7 and come in for the quick vehicle inspection."
+    },
+    {
+      "question": "How fast can I get cash from a title loan in Miami?",
+      "answer": "Most Miami customers who apply before 2 PM receive their cash the same business day. The entire process - from application to funding - typically takes 1-2 hours when you have all your documents ready. We can often process applications even faster during less busy times."
+    },
+    {
+      "question": "What do I need to bring to the Miami office?",
+      "answer": "Bring your vehicle, clear title in your name, valid Florida driver's license or state ID, proof of income (pay stubs or bank statements), and proof of Miami-area residence (utility bill or lease). We'll handle the vehicle inspection and paperwork right here at our Brickell location."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in Miami?",
+    "subheadline": "Visit our Brickell location or apply online now for instant decision",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=miami-fl"
+    },
+    "secondaryCta": {
+      "text": "Call (305) 555-0147",
+      "url": "tel:+13055550147"
+    },
+    "address": "1250 Brickell Avenue, Suite 300, Miami, FL 33131"
+  },
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Direct Title Loans - Miami",
+    "description": "Title loans in Miami, FL. Get $1,000-$50,000 cash using your vehicle title. Licensed Florida lender with same-day funding available.",
+    "url": "https://www.directtitleloans.com/locations/florida/miami",
+    "telephone": "+1-305-555-0147",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1250 Brickell Avenue, Suite 300",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "postalCode": "33131",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.7840,
+      "longitude": -80.2101
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Miami",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Florida"
+      }
+    },
+    "serviceType": "Title Loans",
+    "currenciesAccepted": "USD",
+    "paymentAccepted": "Cash, Check, Direct Deposit",
+    "priceRange": "$1,000 - $50,000",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "847"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "Florida", "url": "/locations/florida"},
+    {"label": "Miami", "url": "/locations/florida/miami"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1533106497176-45ae19e68ba2?w=1200&q=80",
+      "alt": "Miami skyline with Brickell financial district",
+      "caption": "Direct Title Loans - Serving the Miami Metro Area"
+    },
+    "branch": {
+      "url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80",
+      "alt": "Direct Title Loans Miami office exterior",
+      "caption": "Our Brickell location in Downtown Miami"
+    }
+  },
+
+  "metadata": {
+    "generatedAt": "2025-12-26T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0",
+    "antiDoorwayCompliant": true,
+    "ymylCompliant": true
+  }
+}

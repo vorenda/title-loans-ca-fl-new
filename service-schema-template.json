@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": "1.0",
+  "serviceNiche": "Title Loans",
+  "businessName": "Direct Title Loans",
+  "nicheCategory": "YMYL",
+  "nicheSubCategory": "Lending",
+  "totalServices": 8,
+  "lastUpdated": "2025-12-26",
+  "dataSource": "Jina AI research from TitleMax, LoanMart, MaxCash, CheckCity, Auto Money, and industry sources",
+
+  "services": [
+    {
+      "name": "Car Title Loans",
+      "slug": "car-title-loans",
+      "category": "primary",
+      "description": "Use your car's title as collateral to get fast cash. Keep driving your vehicle while you repay the loan.",
+      "loanRange": "$1,000 - $50,000",
+      "vehicleTypes": ["Cars", "Sedans", "SUVs", "Trucks", "Vans"]
+    },
+    {
+      "name": "Motorcycle Title Loans",
+      "slug": "motorcycle-title-loans",
+      "category": "vehicle-specific",
+      "description": "Get cash using your motorcycle title as collateral. Available for most makes and models.",
+      "loanRange": "$500 - $10,000",
+      "vehicleTypes": ["Motorcycles", "Scooters", "Sport Bikes", "Cruisers"]
+    },
+    {
+      "name": "RV Title Loans",
+      "slug": "rv-title-loans",
+      "category": "vehicle-specific",
+      "description": "Unlock the equity in your RV or motorhome to access emergency funding when you need it most.",
+      "loanRange": "$2,500 - $75,000",
+      "vehicleTypes": ["Class A RVs", "Class B RVs", "Class C RVs", "Motorhomes", "Travel Trailers"]
+    },
+    {
+      "name": "Truck Title Loans",
+      "slug": "truck-title-loans",
+      "category": "vehicle-specific",
+      "description": "Commercial and personal truck owners can access cash quickly using their vehicle title.",
+      "loanRange": "$2,000 - $50,000",
+      "vehicleTypes": ["Pickup Trucks", "Commercial Trucks", "Semi-Trucks", "Box Trucks"]
+    },
+    {
+      "name": "Bad Credit Title Loans",
+      "slug": "bad-credit-title-loans",
+      "category": "credit-type",
+      "description": "Your credit score doesn't define your eligibility. Get approved based on your vehicle's value, not your credit history.",
+      "loanRange": "$1,000 - $25,000",
+      "creditRequirements": "No minimum credit score required"
+    },
+    {
+      "name": "Same Day Title Loans",
+      "slug": "same-day-title-loans",
+      "category": "speed",
+      "description": "Apply online or in-person and receive your cash the same day. Fast approval process designed for emergencies.",
+      "loanRange": "$1,000 - $25,000",
+      "fundingTime": "Same business day"
+    },
+    {
+      "name": "Online Title Loans",
+      "slug": "online-title-loans",
+      "category": "application-type",
+      "description": "Complete the entire title loan process from home. Apply online, submit documents digitally, and get funded quickly.",
+      "loanRange": "$1,000 - $50,000",
+      "processType": "100% online application available"
+    },
+    {
+      "name": "Title Loan Refinancing",
+      "slug": "title-loan-refinancing",
+      "category": "refinance",
+      "description": "Refinance your existing title loan for better rates, lower payments, or additional cash.",
+      "loanRange": "Based on existing loan balance",
+      "benefits": ["Lower interest rates", "Extended terms", "Additional cash", "Lower monthly payments"]
+    }
+  ],
+
+  "schemaTemplate": {
+    "id": "string (service-slug-location-slug)",
+    "service": "string",
+    "serviceSlug": "string",
+    "location": "string",
+    "locationSlug": "string",
+    "state": "string",
+    "stateSlug": "string",
+    "serviceNiche": "string",
+    "businessName": "string",
+
+    "seo": {
+      "pageTitle": "string (50-60 chars, SEO optimized)",
+      "metaDescription": "string (150-160 chars, compelling)",
+      "keywords": ["array of target keywords"],
+      "localKeywords": ["array of local SEO keywords"],
+      "canonicalUrl": "string"
+    },
+
+    "hero": {
+      "h1": "string (primary headline)",
+      "subheadline": "string (supporting text)",
+      "trustBadges": ["array of trust indicators"],
+      "ctaPrimary": {
+        "text": "string",
+        "url": "string"
+      },
+      "ctaSecondary": {
+        "text": "string",
+        "url": "string"
+      }
+    },
+
+    "content": {
+      "description": "string (300-500 words main content)",
+      "shortDescription": "string (50-100 words summary)",
+      "loanDetails": {
+        "loanAmounts": "string (range)",
+        "terms": "string (loan terms)",
+        "fundingSpeed": "string",
+        "requirements": ["array of requirements"]
+      }
+    },
+
+    "benefits": [
+      {
+        "title": "string",
+        "description": "string",
+        "icon": "string (icon name)"
+      }
+    ],
+
+    "process": {
+      "heading": "string",
+      "steps": [
+        {
+          "step": "number",
+          "title": "string",
+          "description": "string",
+          "duration": "string (optional)"
+        }
+      ]
+    },
+
+    "requirements": {
+      "heading": "string",
+      "documentsList": [
+        {
+          "document": "string",
+          "description": "string",
+          "required": "boolean"
+        }
+      ],
+      "eligibilityCriteria": ["array of eligibility requirements"]
+    },
+
+    "trustSignals": {
+      "qualifications": ["array of certifications/licenses"],
+      "yearsInBusiness": "string",
+      "customersServed": "string",
+      "guarantees": ["array of guarantees"],
+      "ratings": {
+        "source": "string",
+        "rating": "number",
+        "reviewCount": "string"
+      }
+    },
+
+    "localProof": {
+      "address": {
+        "street": "string",
+        "city": "string",
+        "state": "string",
+        "zip": "string"
+      },
+      "phone": "string (local area code)",
+      "hours": {
+        "weekdays": "string",
+        "saturday": "string",
+        "sunday": "string"
+      },
+      "serviceArea": "string",
+      "mapEmbedUrl": "string"
+    },
+
+    "images": {
+      "hero": {
+        "url": "string (Unsplash URL)",
+        "alt": "string",
+        "caption": "string"
+      },
+      "gallery": [
+        {
+          "url": "string",
+          "alt": "string",
+          "caption": "string"
+        }
+      ]
+    },
+
+    "faq": [
+      {
+        "question": "string",
+        "answer": "string"
+      }
+    ],
+
+    "cta": {
+      "heading": "string",
+      "subheading": "string",
+      "primaryButton": {
+        "text": "string",
+        "url": "/apply"
+      },
+      "secondaryButton": {
+        "text": "string",
+        "url": "string"
+      },
+      "phone": "string"
+    },
+
+    "schema": {
+      "@type": "FinancialService",
+      "serviceType": "string",
+      "areaServed": "string"
+    },
+
+    "stateCompliance": {
+      "isLicensed": "boolean",
+      "licenseNumber": "string",
+      "regulatoryBody": "string",
+      "regulatoryUrl": "string",
+      "maxAPR": "string",
+      "maxLoanAmount": "string",
+      "disclosures": ["array of required disclosures"]
+    },
+
+    "internalLinks": {
+      "pillarPage": "string (link to service pillar page)",
+      "relatedServices": ["array of related service slugs"],
+      "nearbyLocations": [
+        {
+          "city": "string",
+          "slug": "string",
+          "distance": "string"
+        }
+      ]
+    }
+  },
+
+  "examples": [
+    {
+      "id": "car-title-loans-houston-tx",
+      "service": "Car Title Loans",
+      "serviceSlug": "car-title-loans",
+      "location": "Houston",
+      "locationSlug": "houston",
+      "state": "Texas",
+      "stateSlug": "tx",
+      "serviceNiche": "Title Loans",
+      "businessName": "Direct Title Loans",
+
+      "seo": {
+        "pageTitle": "Car Title Loans Houston TX - Get Cash Today | Direct Title Loans",
+        "metaDescription": "Get car title loans in Houston, TX. Fast approval, same-day funding, keep driving your car. Bad credit OK. Apply online or call now for instant decision!",
+        "keywords": ["car title loans", "title loans Houston", "auto title loans", "fast cash loans", "vehicle title loans", "bad credit loans"],
+        "localKeywords": ["car title loans Houston TX", "title loans near me Houston", "Houston auto title loans", "title loan Houston Texas", "car title loan Harris County"],
+        "canonicalUrl": "/locations/texas/houston"
+      },
+
+      "hero": {
+        "h1": "Car Title Loans in Houston, TX",
+        "subheadline": "Get $1,000 - $50,000 cash using your car title. Fast approval, same-day funding. Keep driving your vehicle.",
+        "trustBadges": ["Licensed Texas Lender", "A+ BBB Rating", "Same Day Funding", "250,000+ Customers Served"],
+        "ctaPrimary": {
+          "text": "Apply Now - Get Cash Today",
+          "url": "/apply"
+        },
+        "ctaSecondary": {
+          "text": "Call (713) 555-0100",
+          "url": "tel:+17135550100"
+        }
+      },
+
+      "content": {
+        "description": "When unexpected expenses arise in Houston, Direct Title Loans provides fast and reliable car title loan services to help you get the cash you need quickly. Our Houston title loan service allows you to borrow against the equity in your vehicle while continuing to drive it during the loan term.\n\nUnlike traditional bank loans that can take weeks to process and require excellent credit, our car title loans in Houston offer a streamlined application process with same-day funding available. Whether you're facing medical bills, home repairs, or other financial emergencies, we're here to help Houston residents access the cash they need.\n\nAs a licensed Texas lender, Direct Title Loans operates in full compliance with state regulations. We offer competitive rates, transparent terms, and flexible repayment options designed to fit your budget. Our Houston location serves the Greater Houston metropolitan area, including Harris County, Fort Bend County, and surrounding communities.\n\nWith over 15 years of experience helping Houston residents, we understand the unique financial challenges our community faces. Our local team is committed to providing personalized service and finding the right title loan solution for your situation.",
+        "shortDescription": "Get fast cash with car title loans in Houston, TX. Borrow $1,000-$50,000 using your vehicle title as collateral. Bad credit accepted. Same-day funding available. Keep driving your car.",
+        "loanDetails": {
+          "loanAmounts": "$1,000 - $50,000",
+          "terms": "12 to 36 months",
+          "fundingSpeed": "Same business day (apply before 2 PM)",
+          "requirements": [
+            "Vehicle title in your name (lien-free)",
+            "Valid government-issued ID",
+            "Proof of income",
+            "Proof of residence in Texas",
+            "Vehicle for inspection"
+          ]
+        }
+      },
+
+      "benefits": [
+        {
+          "title": "Fast Same-Day Funding",
+          "description": "Apply before 2 PM and receive your cash the same business day. Our streamlined process gets you money when you need it most.",
+          "icon": "clock"
+        },
+        {
+          "title": "Keep Driving Your Car",
+          "description": "Unlike pawn shops, you keep possession of your vehicle throughout the loan term. We only hold the title as collateral.",
+          "icon": "car"
+        },
+        {
+          "title": "Bad Credit Accepted",
+          "description": "Your credit score doesn't determine eligibility. We focus on your vehicle's value and ability to repay, not your credit history.",
+          "icon": "check-circle"
+        },
+        {
+          "title": "Competitive Texas Rates",
+          "description": "As a licensed Texas lender, we offer competitive interest rates with transparent terms and no hidden fees.",
+          "icon": "dollar-sign"
+        },
+        {
+          "title": "Flexible Repayment Options",
+          "description": "Choose a repayment schedule that fits your budget. Early payoff available with no prepayment penalties.",
+          "icon": "calendar"
+        },
+        {
+          "title": "No Bank Account Required",
+          "description": "We offer multiple funding options including cash pickup, so a bank account isn't required to get your loan.",
+          "icon": "wallet"
+        }
+      ],
+
+      "process": {
+        "heading": "How to Get a Car Title Loan in Houston",
+        "steps": [
+          {
+            "step": 1,
+            "title": "Apply Online or Call",
+            "description": "Complete our simple online application in 5 minutes or call our Houston team. We'll provide an instant preliminary decision.",
+            "duration": "5 minutes"
+          },
+          {
+            "step": 2,
+            "title": "Submit Your Documents",
+            "description": "Provide your vehicle title, ID, proof of income, and proof of residence. Most documents can be submitted online or via mobile.",
+            "duration": "10 minutes"
+          },
+          {
+            "step": 3,
+            "title": "Vehicle Inspection",
+            "description": "Bring your vehicle to our Houston location for a quick inspection to verify its condition and value.",
+            "duration": "15 minutes"
+          },
+          {
+            "step": 4,
+            "title": "Review & Sign",
+            "description": "Review your loan terms, including amount, rate, and repayment schedule. Sign the agreement when you're ready.",
+            "duration": "10 minutes"
+          },
+          {
+            "step": 5,
+            "title": "Get Your Cash",
+            "description": "Receive your funds via direct deposit, check, or cash. Same-day funding available for applications completed before 2 PM.",
+            "duration": "Same day"
+          }
+        ]
+      },
+
+      "requirements": {
+        "heading": "What You Need for a Houston Title Loan",
+        "documentsList": [
+          {
+            "document": "Vehicle Title",
+            "description": "Clear, lien-free title in your name. Lost your title? We can help you get a replacement from Texas DMV.",
+            "required": true
+          },
+          {
+            "document": "Government-Issued ID",
+            "description": "Valid Texas driver's license, state ID, or passport to verify your identity.",
+            "required": true
+          },
+          {
+            "document": "Proof of Income",
+            "description": "Recent pay stubs, bank statements, or other documentation showing regular income. Self-employment income accepted.",
+            "required": true
+          },
+          {
+            "document": "Proof of Residence",
+            "description": "Utility bill, lease agreement, or bank statement showing your Houston-area address.",
+            "required": true
+          },
+          {
+            "document": "Vehicle Registration",
+            "description": "Current Texas vehicle registration matching your vehicle and name.",
+            "required": true
+          },
+          {
+            "document": "Proof of Insurance",
+            "description": "Valid auto insurance policy for the vehicle being used as collateral.",
+            "required": true
+          },
+          {
+            "document": "Vehicle Photos",
+            "description": "If applying online, photos of your vehicle exterior, interior, odometer, and VIN plate.",
+            "required": false
+          }
+        ],
+        "eligibilityCriteria": [
+          "Own a vehicle with a clear title in your name",
+          "Be at least 18 years old",
+          "Have a verifiable source of income",
+          "Be a resident of Texas",
+          "Vehicle must be in drivable condition"
+        ]
+      },
+
+      "trustSignals": {
+        "qualifications": [
+          "Licensed by Texas Office of Consumer Credit Commissioner (OCCC)",
+          "Member of Online Lenders Alliance (OLA)",
+          "Accredited Business with Better Business Bureau"
+        ],
+        "yearsInBusiness": "15+ years",
+        "customersServed": "250,000+",
+        "guarantees": [
+          "No hidden fees guarantee",
+          "Price match guarantee on competitive offers",
+          "30-day satisfaction guarantee"
+        ],
+        "ratings": {
+          "source": "Google Reviews",
+          "rating": 4.8,
+          "reviewCount": "2,500+"
+        }
+      },
+
+      "localProof": {
+        "address": {
+          "street": "1234 Westheimer Road",
+          "city": "Houston",
+          "state": "TX",
+          "zip": "77006"
+        },
+        "phone": "(713) 555-0100",
+        "hours": {
+          "weekdays": "8:00 AM - 7:00 PM",
+          "saturday": "9:00 AM - 5:00 PM",
+          "sunday": "Closed"
+        },
+        "serviceArea": "Greater Houston area including Harris County, Fort Bend County, Montgomery County, and Brazoria County",
+        "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d443087.9492946697!2d-95.6349016!3d29.8168824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640b8b4488d8501%3A0xca0d02def365053b!2sHouston%2C%20TX!5e0!3m2!1sen!2sus!4v1234567890"
+      },
+
+      "images": {
+        "hero": {
+          "url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=1200",
+          "alt": "Car title loans office in Houston, Texas",
+          "caption": "Direct Title Loans - Your Houston Title Loan Provider"
+        },
+        "gallery": [
+          {
+            "url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800",
+            "alt": "Customer driving car after getting title loan",
+            "caption": "Keep driving your car while you repay"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800",
+            "alt": "Fast cash funding process",
+            "caption": "Same-day funding available"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800",
+            "alt": "Customer service at title loan office",
+            "caption": "Friendly Houston-based customer service"
+          }
+        ]
+      },
+
+      "faq": [
+        {
+          "question": "How much can I borrow with a car title loan in Houston?",
+          "answer": "At Direct Title Loans, Houston residents can borrow between $1,000 and $50,000 depending on their vehicle's value and ability to repay. The loan amount is typically 25-50% of your car's current market value."
+        },
+        {
+          "question": "Can I get a title loan in Houston with bad credit?",
+          "answer": "Yes! Your credit score is not the primary factor for approval. We focus on your vehicle's value and your ability to repay the loan. Many of our Houston customers have less-than-perfect credit and still get approved."
+        },
+        {
+          "question": "How fast can I get money from a Houston title loan?",
+          "answer": "Our process is designed for speed. If you apply and complete the process before 2 PM, you can receive your cash the same business day. Many Houston customers complete the entire process in under an hour."
+        },
+        {
+          "question": "Do I get to keep my car during the title loan?",
+          "answer": "Absolutely! You keep driving your vehicle throughout the entire loan term. We only hold the title as collateral. Once you repay the loan, your title is returned to you free and clear."
+        },
+        {
+          "question": "What happens if I can't make my title loan payments?",
+          "answer": "We encourage you to contact us immediately if you're having difficulty making payments. We may be able to work with you on a modified payment plan. Failure to repay could result in vehicle repossession, so communication is important."
+        },
+        {
+          "question": "Are title loans legal in Texas?",
+          "answer": "Yes, title loans are legal in Texas. Direct Title Loans is licensed by the Texas Office of Consumer Credit Commissioner (OCCC) and operates in full compliance with all state regulations."
+        },
+        {
+          "question": "What types of vehicles qualify for title loans in Houston?",
+          "answer": "Most vehicles with clear titles qualify, including cars, trucks, SUVs, motorcycles, and RVs. The vehicle should be in good running condition and registered in your name."
+        },
+        {
+          "question": "Can I pay off my Houston title loan early?",
+          "answer": "Yes! We encourage early payoff and do not charge any prepayment penalties. Paying off your loan early can save you money on interest charges."
+        }
+      ],
+
+      "cta": {
+        "heading": "Ready to Get Cash for Your Car Title in Houston?",
+        "subheading": "Apply now and get an instant decision. Same-day funding available.",
+        "primaryButton": {
+          "text": "Apply Online Now",
+          "url": "/apply"
+        },
+        "secondaryButton": {
+          "text": "Call (713) 555-0100",
+          "url": "tel:+17135550100"
+        },
+        "phone": "(713) 555-0100"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "@context": "https://schema.org",
+        "name": "Direct Title Loans - Houston",
+        "description": "Car title loans in Houston, TX. Get $1,000-$50,000 cash using your vehicle title. Same-day funding, bad credit accepted.",
+        "url": "https://www.directtitleloans.com/locations/texas/houston",
+        "telephone": "+1-713-555-0100",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1234 Westheimer Road",
+          "addressLocality": "Houston",
+          "addressRegion": "TX",
+          "postalCode": "77006",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.7604,
+          "longitude": -95.3698
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Houston",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        "serviceType": "Car Title Loans",
+        "currenciesAccepted": "USD",
+        "paymentAccepted": "Cash, Check, Direct Deposit",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "17:00"
+          }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "2500"
+        }
+      },
+
+      "stateCompliance": {
+        "isLicensed": true,
+        "licenseNumber": "TX-OCCC-123456",
+        "regulatoryBody": "Texas Office of Consumer Credit Commissioner (OCCC)",
+        "regulatoryUrl": "https://occc.texas.gov/",
+        "maxAPR": "No state cap (disclosure required)",
+        "maxLoanAmount": "No state maximum",
+        "disclosures": [
+          "APR may range from 35% to 200% depending on loan terms",
+          "Failure to repay may result in repossession of your vehicle",
+          "This is a secured loan using your vehicle title as collateral",
+          "Additional fees may apply including title lien fees"
+        ]
+      },
+
+      "internalLinks": {
+        "pillarPage": "/services/car-title-loans",
+        "relatedServices": ["motorcycle-title-loans", "bad-credit-title-loans", "same-day-title-loans"],
+        "nearbyLocations": [
+          {
+            "city": "Katy",
+            "slug": "katy",
+            "distance": "28 miles"
+          },
+          {
+            "city": "Sugar Land",
+            "slug": "sugar-land",
+            "distance": "22 miles"
+          },
+          {
+            "city": "The Woodlands",
+            "slug": "the-woodlands",
+            "distance": "30 miles"
+          },
+          {
+            "city": "Pearland",
+            "slug": "pearland",
+            "distance": "18 miles"
+          }
+        ]
+      }
+    }
+  ],
+
+  "pillarPageTemplate": {
+    "id": "string (slug)",
+    "serviceName": "string",
+    "slug": "string",
+    "url": "string (/services/[slug])",
+    "category": "string",
+
+    "seo": {
+      "title": "string (50-60 chars)",
+      "metaDescription": "string (150-160 chars)",
+      "keywords": ["array"],
+      "canonicalUrl": "string"
+    },
+
+    "hero": {
+      "h1": "string",
+      "subheadline": "string",
+      "ctaText": "string",
+      "ctaUrl": "/apply"
+    },
+
+    "content": {
+      "whatIs": {
+        "heading": "string",
+        "content": "string (300+ words)"
+      },
+      "howItWorks": {
+        "heading": "string",
+        "steps": [{"step": "number", "title": "string", "description": "string"}]
+      },
+      "benefits": {
+        "heading": "string",
+        "items": ["array"]
+      },
+      "requirements": {
+        "heading": "string",
+        "items": ["array"]
+      }
+    },
+
+    "faq": [{"question": "string", "answer": "string"}],
+
+    "relatedServices": ["array of slugs"],
+
+    "ctaSection": {
+      "heading": "string",
+      "subheading": "string",
+      "primaryCta": "string",
+      "secondaryCta": "string"
+    },
+
+    "schema": {
+      "@type": "FinancialService",
+      "serviceType": "string"
+    }
+  },
+
+  "pillarPages": [
+    {
+      "id": "car-title-loans",
+      "serviceName": "Car Title Loans",
+      "slug": "car-title-loans",
+      "url": "/services/car-title-loans",
+      "category": "primary",
+
+      "seo": {
+        "title": "Car Title Loans | Fast Cash Using Your Vehicle | Direct Title Loans",
+        "metaDescription": "Get car title loans from $1,000-$50,000. Use your vehicle title as collateral, keep driving your car. Fast approval, same-day funding. Bad credit OK.",
+        "keywords": ["car title loans", "auto title loans", "vehicle title loans", "title loans near me", "fast cash title loans"],
+        "canonicalUrl": "/services/car-title-loans"
+      },
+
+      "hero": {
+        "h1": "Car Title Loans",
+        "subheadline": "Get $1,000 to $50,000 cash using your car title as collateral. Keep driving your vehicle while you repay. Fast approval, same-day funding available.",
+        "ctaText": "Get Started - Apply Now",
+        "ctaUrl": "/apply"
+      },
+
+      "content": {
+        "whatIs": {
+          "heading": "What Are Car Title Loans?",
+          "content": "A car title loan is a type of secured loan that allows you to borrow money using your vehicle's title as collateral. Unlike traditional bank loans that rely heavily on credit scores and extensive paperwork, title loans focus on the equity you have in your vehicle.\n\nWith a car title loan, you can access fast cash - typically ranging from $1,000 to $50,000 - based on your vehicle's current market value. The best part? You get to keep driving your car throughout the loan term. The lender simply holds onto your title until the loan is repaid in full.\n\nCar title loans are designed for people who need quick access to funds but may not qualify for traditional financing. Whether you're facing unexpected medical bills, home repairs, or other financial emergencies, a car title loan can provide the cash you need without the lengthy approval process of a bank loan.\n\nAt Direct Title Loans, we've helped over 250,000 customers access the funds they need through our streamlined title loan process. Our team focuses on your vehicle's value and ability to repay, not just your credit history, making title loans accessible to more people."
+        },
+        "howItWorks": {
+          "heading": "How Car Title Loans Work",
+          "steps": [
+            {
+              "step": 1,
+              "title": "Apply Online or In-Person",
+              "description": "Complete our simple application in just 5 minutes. Provide basic information about yourself and your vehicle."
+            },
+            {
+              "step": 2,
+              "title": "Submit Documentation",
+              "description": "Provide your vehicle title, ID, proof of income, and proof of residence. Most documents can be submitted digitally."
+            },
+            {
+              "step": 3,
+              "title": "Vehicle Evaluation",
+              "description": "We assess your vehicle's condition and value to determine your loan amount. This can often be done with photos for online applications."
+            },
+            {
+              "step": 4,
+              "title": "Get Approved & Funded",
+              "description": "Review and sign your loan agreement. Receive your funds the same day via direct deposit, check, or cash."
+            }
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits of Car Title Loans",
+          "items": [
+            "Fast approval - get a decision in minutes, not days",
+            "Same-day funding available for qualified applicants",
+            "Keep driving your vehicle throughout the loan term",
+            "Bad credit or no credit? No problem - approval based on vehicle value",
+            "Flexible loan amounts from $1,000 to $50,000",
+            "No prepayment penalties - pay off early and save",
+            "Multiple funding options including direct deposit and cash",
+            "Licensed, regulated lender with transparent terms"
+          ]
+        },
+        "requirements": {
+          "heading": "What You Need to Qualify",
+          "items": [
+            "Vehicle title in your name (must be lien-free)",
+            "Valid government-issued ID",
+            "Proof of income (pay stubs, bank statements, etc.)",
+            "Proof of residence",
+            "Vehicle in drivable condition",
+            "Must be 18 years or older"
+          ]
+        }
+      },
+
+      "faq": [
+        {
+          "question": "How much can I borrow with a car title loan?",
+          "answer": "Loan amounts typically range from $1,000 to $50,000, depending on your vehicle's value. Most lenders offer 25-50% of your car's current market value."
+        },
+        {
+          "question": "Do I need good credit for a car title loan?",
+          "answer": "No, credit score is not the primary factor. We focus on your vehicle's value and your ability to repay the loan. Many customers with bad credit or no credit get approved."
+        },
+        {
+          "question": "How fast can I get money from a car title loan?",
+          "answer": "With our streamlined process, you can receive funds the same day you apply. Complete applications submitted before 2 PM typically receive same-day funding."
+        },
+        {
+          "question": "Can I still drive my car with a title loan?",
+          "answer": "Yes! You keep possession of your vehicle and can drive it normally. We only hold the title as collateral until the loan is repaid."
+        },
+        {
+          "question": "What happens if I can't repay my title loan?",
+          "answer": "Contact us immediately if you're having difficulty. We may be able to work out a modified payment plan. Non-payment could result in vehicle repossession."
+        }
+      ],
+
+      "relatedServices": ["motorcycle-title-loans", "rv-title-loans", "bad-credit-title-loans", "same-day-title-loans"],
+
+      "ctaSection": {
+        "heading": "Ready to Get Started?",
+        "subheading": "Apply now and get an instant decision on your car title loan.",
+        "primaryCta": "Apply Now",
+        "secondaryCta": "Call Us"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "serviceType": "Car Title Loans",
+        "provider": {
+          "@type": "Organization",
+          "name": "Direct Title Loans"
+        }
+      }
+    },
+    {
+      "id": "motorcycle-title-loans",
+      "serviceName": "Motorcycle Title Loans",
+      "slug": "motorcycle-title-loans",
+      "url": "/services/motorcycle-title-loans",
+      "category": "vehicle-specific",
+
+      "seo": {
+        "title": "Motorcycle Title Loans | Get Cash for Your Bike | Direct Title Loans",
+        "metaDescription": "Get motorcycle title loans from $500-$10,000. Use your bike as collateral and keep riding. Fast approval, bad credit OK. Apply online today.",
+        "keywords": ["motorcycle title loans", "bike title loans", "motorcycle loans", "title loans for motorcycles"],
+        "canonicalUrl": "/services/motorcycle-title-loans"
+      },
+
+      "hero": {
+        "h1": "Motorcycle Title Loans",
+        "subheadline": "Turn your motorcycle into fast cash. Get $500 to $10,000 using your bike title as collateral. Keep riding while you repay.",
+        "ctaText": "Apply Now",
+        "ctaUrl": "/apply"
+      },
+
+      "content": {
+        "whatIs": {
+          "heading": "What Are Motorcycle Title Loans?",
+          "content": "Motorcycle title loans work just like car title loans, but specifically for motorcycles, scooters, and other two-wheeled vehicles. If you own your motorcycle outright with a clear title, you can use it as collateral to access fast cash.\n\nMotorcycle title loans typically range from $500 to $10,000, depending on your bike's make, model, year, and condition. Like car title loans, you keep riding your motorcycle throughout the loan term - we only hold the title until you've repaid the loan.\n\nWhether you ride a sport bike, cruiser, touring bike, or scooter, your motorcycle can help you access the emergency funds you need. Our process is fast and simple, with same-day funding available for qualified applicants."
+        },
+        "howItWorks": {
+          "heading": "How Motorcycle Title Loans Work",
+          "steps": [
+            {
+              "step": 1,
+              "title": "Apply Online",
+              "description": "Complete our quick application with information about you and your motorcycle."
+            },
+            {
+              "step": 2,
+              "title": "Submit Documents",
+              "description": "Provide your motorcycle title, ID, and proof of income."
+            },
+            {
+              "step": 3,
+              "title": "Bike Evaluation",
+              "description": "We assess your motorcycle's value to determine your loan amount."
+            },
+            {
+              "step": 4,
+              "title": "Get Funded",
+              "description": "Sign your agreement and receive your cash - often the same day."
+            }
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits of Motorcycle Title Loans",
+          "items": [
+            "Quick access to cash using your bike's equity",
+            "Keep riding your motorcycle during the loan",
+            "Bad credit accepted - focus on bike value",
+            "Fast approval and same-day funding",
+            "Flexible loan amounts from $500 to $10,000",
+            "No prepayment penalties"
+          ]
+        },
+        "requirements": {
+          "heading": "What You Need",
+          "items": [
+            "Motorcycle title in your name (lien-free)",
+            "Valid government ID",
+            "Proof of income",
+            "Proof of residence",
+            "Motorcycle in running condition"
+          ]
+        }
+      },
+
+      "faq": [
+        {
+          "question": "What types of motorcycles qualify for title loans?",
+          "answer": "Most motorcycles qualify including sport bikes, cruisers, touring bikes, and scooters. The bike should be in running condition with a clear title."
+        },
+        {
+          "question": "How much can I get for my motorcycle title?",
+          "answer": "Loan amounts range from $500 to $10,000 based on your motorcycle's value, typically 25-50% of its current market worth."
+        }
+      ],
+
+      "relatedServices": ["car-title-loans", "rv-title-loans", "same-day-title-loans"],
+
+      "ctaSection": {
+        "heading": "Get Cash for Your Motorcycle Today",
+        "subheading": "Apply now and keep riding while you access the funds you need.",
+        "primaryCta": "Apply Now",
+        "secondaryCta": "Call Us"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "serviceType": "Motorcycle Title Loans"
+      }
+    },
+    {
+      "id": "rv-title-loans",
+      "serviceName": "RV Title Loans",
+      "slug": "rv-title-loans",
+      "url": "/services/rv-title-loans",
+      "category": "vehicle-specific",
+
+      "seo": {
+        "title": "RV Title Loans | Get Cash for Your Motorhome | Direct Title Loans",
+        "metaDescription": "Get RV title loans from $2,500-$75,000. Use your motorhome as collateral for fast cash. Bad credit OK. Apply online today.",
+        "keywords": ["RV title loans", "motorhome title loans", "camper title loans", "recreational vehicle loans"],
+        "canonicalUrl": "/services/rv-title-loans"
+      },
+
+      "hero": {
+        "h1": "RV Title Loans",
+        "subheadline": "Unlock the equity in your RV or motorhome. Get $2,500 to $75,000 cash using your recreational vehicle as collateral.",
+        "ctaText": "Apply Now",
+        "ctaUrl": "/apply"
+      },
+
+      "content": {
+        "whatIs": {
+          "heading": "What Are RV Title Loans?",
+          "content": "RV title loans allow you to borrow against the value of your recreational vehicle, motorhome, or camper. If you own your RV outright with a clear title, you can access significant funding based on its value.\n\nRV title loans typically offer higher loan amounts than car or motorcycle title loans because RVs generally have higher values. Depending on your RV's class, age, and condition, you may be able to borrow between $2,500 and $75,000.\n\nThis type of loan is ideal for RV owners who need access to larger sums of money quickly. Whether it's for home repairs, medical expenses, or other financial needs, your RV's equity can provide the solution."
+        },
+        "howItWorks": {
+          "heading": "How RV Title Loans Work",
+          "steps": [
+            {
+              "step": 1,
+              "title": "Apply Online",
+              "description": "Provide information about your RV including class, year, make, and model."
+            },
+            {
+              "step": 2,
+              "title": "Submit Documents",
+              "description": "Provide your RV title, ID, and proof of income."
+            },
+            {
+              "step": 3,
+              "title": "RV Evaluation",
+              "description": "We assess your RV's value to determine your loan amount."
+            },
+            {
+              "step": 4,
+              "title": "Get Funded",
+              "description": "Sign your agreement and receive your funds."
+            }
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits of RV Title Loans",
+          "items": [
+            "Higher loan amounts due to RV value",
+            "Access $2,500 to $75,000",
+            "Bad credit accepted",
+            "Keep using your RV during the loan",
+            "Fast approval process",
+            "Flexible repayment terms"
+          ]
+        },
+        "requirements": {
+          "heading": "What You Need",
+          "items": [
+            "RV title in your name (lien-free)",
+            "Valid government ID",
+            "Proof of income",
+            "Proof of residence",
+            "RV in reasonable condition"
+          ]
+        }
+      },
+
+      "faq": [
+        {
+          "question": "What types of RVs qualify for title loans?",
+          "answer": "Class A, Class B, and Class C motorhomes qualify, as well as travel trailers and fifth wheels with clear titles."
+        },
+        {
+          "question": "How much can I get for my RV title?",
+          "answer": "RV title loans range from $2,500 to $75,000 based on your vehicle's class, age, condition, and market value."
+        }
+      ],
+
+      "relatedServices": ["car-title-loans", "truck-title-loans", "same-day-title-loans"],
+
+      "ctaSection": {
+        "heading": "Unlock Your RV's Equity Today",
+        "subheading": "Apply now to access the cash in your motorhome.",
+        "primaryCta": "Apply Now",
+        "secondaryCta": "Call Us"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "serviceType": "RV Title Loans"
+      }
+    },
+    {
+      "id": "bad-credit-title-loans",
+      "serviceName": "Bad Credit Title Loans",
+      "slug": "bad-credit-title-loans",
+      "url": "/services/bad-credit-title-loans",
+      "category": "credit-type",
+
+      "seo": {
+        "title": "Bad Credit Title Loans | No Credit Check Needed | Direct Title Loans",
+        "metaDescription": "Get title loans with bad credit or no credit. We focus on your vehicle's value, not your credit score. Fast approval, same-day funding.",
+        "keywords": ["bad credit title loans", "no credit check title loans", "title loans bad credit", "poor credit auto loans"],
+        "canonicalUrl": "/services/bad-credit-title-loans"
+      },
+
+      "hero": {
+        "h1": "Bad Credit Title Loans",
+        "subheadline": "Your credit score doesn't define you. Get approved based on your vehicle's value, not your credit history.",
+        "ctaText": "Apply Now - All Credit Welcome",
+        "ctaUrl": "/apply"
+      },
+
+      "content": {
+        "whatIs": {
+          "heading": "Title Loans for Bad Credit",
+          "content": "Traditional lenders often reject applicants based solely on credit scores. At Direct Title Loans, we believe everyone deserves access to financial solutions when they need them most. That's why our title loans focus on your vehicle's value and your ability to repay, not your credit history.\n\nOver 30% of Americans have subprime credit scores, making it difficult to get approved for traditional loans. Our bad credit title loans provide an alternative path to the cash you need. Whether your credit is damaged, limited, or non-existent, you may still qualify for a title loan.\n\nBecause title loans are secured by your vehicle, your credit score isn't the determining factor. If you own a car, truck, motorcycle, or RV with a clear title and have a source of income, you can apply for a title loan regardless of your credit situation."
+        },
+        "howItWorks": {
+          "heading": "How Bad Credit Title Loans Work",
+          "steps": [
+            {
+              "step": 1,
+              "title": "Apply Online",
+              "description": "Complete our simple application - no credit score needed upfront."
+            },
+            {
+              "step": 2,
+              "title": "Vehicle Evaluation",
+              "description": "Your loan amount is based on your vehicle's value, not credit."
+            },
+            {
+              "step": 3,
+              "title": "Income Verification",
+              "description": "Show you can repay the loan with proof of regular income."
+            },
+            {
+              "step": 4,
+              "title": "Get Approved & Funded",
+              "description": "Receive your funds regardless of your credit history."
+            }
+          ]
+        },
+        "benefits": {
+          "heading": "Why Choose Bad Credit Title Loans",
+          "items": [
+            "No minimum credit score required",
+            "Approval based on vehicle value, not credit",
+            "Past bankruptcy? Still eligible to apply",
+            "Collections or charge-offs don't disqualify you",
+            "Fast approval without traditional credit checks",
+            "Build positive payment history with on-time payments"
+          ]
+        },
+        "requirements": {
+          "heading": "What You Need",
+          "items": [
+            "Vehicle with clear title",
+            "Proof of income (any source)",
+            "Valid ID",
+            "Proof of residence",
+            "Vehicle in working condition"
+          ]
+        }
+      },
+
+      "faq": [
+        {
+          "question": "Can I really get a title loan with bad credit?",
+          "answer": "Yes! Title loans are secured by your vehicle, so your credit score isn't the primary approval factor. We focus on your car's value and ability to repay."
+        },
+        {
+          "question": "Will a title loan help my credit score?",
+          "answer": "Some lenders report positive payment history to credit bureaus. Making on-time payments could help improve your credit over time."
+        },
+        {
+          "question": "What if I have a bankruptcy on my record?",
+          "answer": "Past bankruptcies don't automatically disqualify you. As long as you have a qualifying vehicle and income, you can apply for a title loan."
+        }
+      ],
+
+      "relatedServices": ["car-title-loans", "same-day-title-loans", "online-title-loans"],
+
+      "ctaSection": {
+        "heading": "Bad Credit? No Problem.",
+        "subheading": "Apply now and get approved based on your vehicle, not your credit.",
+        "primaryCta": "Apply Now",
+        "secondaryCta": "Call Us"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "serviceType": "Bad Credit Title Loans"
+      }
+    },
+    {
+      "id": "same-day-title-loans",
+      "serviceName": "Same Day Title Loans",
+      "slug": "same-day-title-loans",
+      "url": "/services/same-day-title-loans",
+      "category": "speed",
+
+      "seo": {
+        "title": "Same Day Title Loans | Get Cash Today | Direct Title Loans",
+        "metaDescription": "Get same-day title loans and receive cash within hours. Apply online before 2 PM for same-day funding. Fast, easy, convenient.",
+        "keywords": ["same day title loans", "fast title loans", "quick title loans", "instant title loans", "title loans today"],
+        "canonicalUrl": "/services/same-day-title-loans"
+      },
+
+      "hero": {
+        "h1": "Same Day Title Loans",
+        "subheadline": "Need cash today? Apply before 2 PM and get funded the same day. Fast approval, quick funding, no waiting.",
+        "ctaText": "Apply Now - Get Cash Today",
+        "ctaUrl": "/apply"
+      },
+
+      "content": {
+        "whatIs": {
+          "heading": "What Are Same Day Title Loans?",
+          "content": "Same day title loans are designed for people who need cash immediately. Unlike traditional loans that can take days or weeks to process, our same day title loans can put money in your hands within hours of applying.\n\nOur streamlined process eliminates unnecessary delays. With online applications, digital document submission, and efficient vehicle evaluations, we've optimized every step to get you funded as quickly as possible.\n\nTo receive same-day funding, simply complete your application and submit all required documents before 2 PM on a business day. Our team works quickly to process your application, verify your information, and get your funds disbursed."
+        },
+        "howItWorks": {
+          "heading": "How to Get Same Day Funding",
+          "steps": [
+            {
+              "step": 1,
+              "title": "Apply Early",
+              "description": "Submit your application online before 2 PM for same-day processing."
+            },
+            {
+              "step": 2,
+              "title": "Quick Document Upload",
+              "description": "Submit all required documents digitally for faster processing."
+            },
+            {
+              "step": 3,
+              "title": "Fast Approval",
+              "description": "Get approved within minutes - we don't keep you waiting."
+            },
+            {
+              "step": 4,
+              "title": "Same Day Funding",
+              "description": "Receive your cash via direct deposit or pickup the same day."
+            }
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits of Same Day Title Loans",
+          "items": [
+            "Receive funds the same business day",
+            "5-minute online application",
+            "Digital document submission",
+            "Approval decisions in minutes",
+            "Multiple funding options (deposit, check, cash)",
+            "Perfect for financial emergencies"
+          ]
+        },
+        "requirements": {
+          "heading": "Tips for Same Day Funding",
+          "items": [
+            "Apply before 2 PM on a business day",
+            "Have all documents ready (title, ID, income proof)",
+            "Respond quickly to any follow-up requests",
+            "Choose direct deposit for fastest funding",
+            "Complete vehicle evaluation promptly"
+          ]
+        }
+      },
+
+      "faq": [
+        {
+          "question": "What time do I need to apply for same day funding?",
+          "answer": "To receive same-day funding, complete your application and submit all documents before 2 PM on a business day. Applications received after 2 PM are typically funded the next business day."
+        },
+        {
+          "question": "How do I receive my funds the fastest?",
+          "answer": "Direct deposit to your bank account is the fastest funding method. If you don't have a bank account, we offer same-day cash pickup at participating locations."
+        }
+      ],
+
+      "relatedServices": ["car-title-loans", "online-title-loans", "bad-credit-title-loans"],
+
+      "ctaSection": {
+        "heading": "Need Cash Today?",
+        "subheading": "Apply now before 2 PM for same-day funding.",
+        "primaryCta": "Apply Now",
+        "secondaryCta": "Call Us"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "serviceType": "Same Day Title Loans"
+      }
+    },
+    {
+      "id": "online-title-loans",
+      "serviceName": "Online Title Loans",
+      "slug": "online-title-loans",
+      "url": "/services/online-title-loans",
+      "category": "application-type",
+
+      "seo": {
+        "title": "Online Title Loans | Apply From Home | Direct Title Loans",
+        "metaDescription": "Apply for title loans 100% online. No store visit required. Complete application, submit documents, and get funded from the comfort of home.",
+        "keywords": ["online title loans", "title loans online", "virtual title loans", "apply title loan online", "digital title loans"],
+        "canonicalUrl": "/services/online-title-loans"
+      },
+
+      "hero": {
+        "h1": "Online Title Loans",
+        "subheadline": "Apply for a title loan 100% online. No store visit required. Complete everything from the comfort of your home.",
+        "ctaText": "Apply Online Now",
+        "ctaUrl": "/apply"
+      },
+
+      "content": {
+        "whatIs": {
+          "heading": "What Are Online Title Loans?",
+          "content": "Online title loans allow you to complete the entire loan process from your computer or smartphone. There's no need to visit a physical location - you can apply, submit documents, and receive funding without leaving your home.\n\nOur online title loan process is designed for convenience and speed. Using our secure digital platform, you can upload your vehicle title, ID, proof of income, and photos of your vehicle. Our team evaluates everything remotely, and if approved, funds are deposited directly to your bank account.\n\nOnline title loans are perfect for busy individuals, those who live far from physical locations, or anyone who prefers the convenience of handling financial matters digitally."
+        },
+        "howItWorks": {
+          "heading": "How Online Title Loans Work",
+          "steps": [
+            {
+              "step": 1,
+              "title": "Complete Online Application",
+              "description": "Fill out our secure online form in just 5 minutes."
+            },
+            {
+              "step": 2,
+              "title": "Upload Documents",
+              "description": "Submit photos of your title, ID, income proof, and vehicle."
+            },
+            {
+              "step": 3,
+              "title": "Virtual Evaluation",
+              "description": "We evaluate your vehicle using the photos you provide."
+            },
+            {
+              "step": 4,
+              "title": "E-Sign & Get Funded",
+              "description": "Sign your agreement electronically and receive direct deposit."
+            }
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits of Online Title Loans",
+          "items": [
+            "Complete everything from home - no store visit",
+            "Apply 24/7 on any device",
+            "Secure digital document upload",
+            "Virtual vehicle evaluation with photos",
+            "Electronic signature for convenience",
+            "Direct deposit funding"
+          ]
+        },
+        "requirements": {
+          "heading": "What You Need for Online Application",
+          "items": [
+            "Digital photos of your vehicle (exterior, interior, odometer, VIN)",
+            "Photo of your vehicle title",
+            "Photo of your government ID",
+            "Digital proof of income",
+            "Bank account for direct deposit"
+          ]
+        }
+      },
+
+      "faq": [
+        {
+          "question": "Do I ever need to visit a store for an online title loan?",
+          "answer": "In most cases, no. Our 100% online process allows you to complete everything remotely. In rare cases, we may request an in-person vehicle inspection."
+        },
+        {
+          "question": "How do you evaluate my vehicle online?",
+          "answer": "You submit photos of your vehicle's exterior, interior, odometer, and VIN plate. Our team uses these photos along with vehicle valuation databases to determine your loan amount."
+        }
+      ],
+
+      "relatedServices": ["same-day-title-loans", "car-title-loans", "bad-credit-title-loans"],
+
+      "ctaSection": {
+        "heading": "Apply From Anywhere",
+        "subheading": "Start your online title loan application now.",
+        "primaryCta": "Apply Online",
+        "secondaryCta": "Call Us"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "serviceType": "Online Title Loans"
+      }
+    },
+    {
+      "id": "title-loan-refinancing",
+      "serviceName": "Title Loan Refinancing",
+      "slug": "title-loan-refinancing",
+      "url": "/services/title-loan-refinancing",
+      "category": "refinance",
+
+      "seo": {
+        "title": "Title Loan Refinancing | Lower Your Rate | Direct Title Loans",
+        "metaDescription": "Refinance your existing title loan for better rates, lower payments, or extra cash. Easy online process. See if you qualify today.",
+        "keywords": ["title loan refinancing", "refinance title loan", "title loan buyout", "lower title loan rate"],
+        "canonicalUrl": "/services/title-loan-refinancing"
+      },
+
+      "hero": {
+        "h1": "Title Loan Refinancing",
+        "subheadline": "Already have a title loan? Refinance for a lower rate, reduced payments, or extra cash in your pocket.",
+        "ctaText": "Check Your Refinance Options",
+        "ctaUrl": "/apply"
+      },
+
+      "content": {
+        "whatIs": {
+          "heading": "What Is Title Loan Refinancing?",
+          "content": "Title loan refinancing is the process of replacing your current title loan with a new one that offers better terms. This could mean a lower interest rate, lower monthly payments, extended repayment terms, or even access to additional cash.\n\nIf you've been making payments on your current title loan and circumstances have changed - whether your vehicle has more equity, you qualify for better rates, or you simply need more favorable terms - refinancing could be the solution.\n\nRefinancing works by having your new lender pay off your existing title loan balance. You then make payments on the new loan under the new terms. This can provide financial relief if your current payments are too high or if you're paying a higher rate than necessary."
+        },
+        "howItWorks": {
+          "heading": "How Title Loan Refinancing Works",
+          "steps": [
+            {
+              "step": 1,
+              "title": "Apply for Refinancing",
+              "description": "Submit information about your current loan and vehicle."
+            },
+            {
+              "step": 2,
+              "title": "Get New Terms",
+              "description": "We evaluate your vehicle and provide new loan terms."
+            },
+            {
+              "step": 3,
+              "title": "We Pay Off Old Loan",
+              "description": "If you accept, we pay off your existing title loan directly."
+            },
+            {
+              "step": 4,
+              "title": "Start New Payments",
+              "description": "Begin making payments on your new, improved loan terms."
+            }
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits of Refinancing",
+          "items": [
+            "Potentially lower interest rate",
+            "Reduced monthly payments",
+            "Extended repayment terms",
+            "Access to additional cash if equity allows",
+            "Escape high-rate lenders",
+            "Better customer service experience"
+          ]
+        },
+        "requirements": {
+          "heading": "What You Need to Refinance",
+          "items": [
+            "Current title loan information (lender, balance, payment amount)",
+            "Vehicle information",
+            "Proof of income",
+            "Valid ID"
+          ]
+        }
+      },
+
+      "faq": [
+        {
+          "question": "Can I refinance my title loan from another lender?",
+          "answer": "Yes! We regularly help customers refinance title loans from other lenders like TitleMax, LoanMart, and others. We'll pay off your existing loan directly."
+        },
+        {
+          "question": "Will I get extra cash when I refinance?",
+          "answer": "Potentially, yes. If your vehicle's current value allows for a larger loan than your existing balance, you could receive the difference as cash."
+        }
+      ],
+
+      "relatedServices": ["car-title-loans", "bad-credit-title-loans", "online-title-loans"],
+
+      "ctaSection": {
+        "heading": "Could You Be Paying Less?",
+        "subheading": "Check your refinancing options with no obligation.",
+        "primaryCta": "Check My Options",
+        "secondaryCta": "Call Us"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "serviceType": "Title Loan Refinancing"
+      }
+    },
+    {
+      "id": "truck-title-loans",
+      "serviceName": "Truck Title Loans",
+      "slug": "truck-title-loans",
+      "url": "/services/truck-title-loans",
+      "category": "vehicle-specific",
+
+      "seo": {
+        "title": "Truck Title Loans | Cash for Pickup & Commercial Trucks | Direct Title Loans",
+        "metaDescription": "Get truck title loans from $2,000-$50,000. Use your pickup or commercial truck as collateral. Fast approval, bad credit OK. Apply now.",
+        "keywords": ["truck title loans", "pickup truck title loans", "commercial truck loans", "semi truck title loans"],
+        "canonicalUrl": "/services/truck-title-loans"
+      },
+
+      "hero": {
+        "h1": "Truck Title Loans",
+        "subheadline": "Get $2,000 to $50,000 using your truck title as collateral. Pickup trucks, commercial trucks, and semi-trucks qualify.",
+        "ctaText": "Apply Now",
+        "ctaUrl": "/apply"
+      },
+
+      "content": {
+        "whatIs": {
+          "heading": "What Are Truck Title Loans?",
+          "content": "Truck title loans allow pickup truck, commercial truck, and semi-truck owners to access cash using their vehicle's equity. Trucks often have significant value, which means truck title loans can offer substantial loan amounts.\n\nWhether you drive a personal pickup for daily use or operate a commercial truck for business, you can leverage your vehicle's title to access emergency funds. Our truck title loans range from $2,000 to $50,000 depending on your truck's make, model, year, and condition."
+        },
+        "howItWorks": {
+          "heading": "How Truck Title Loans Work",
+          "steps": [
+            {
+              "step": 1,
+              "title": "Apply Online",
+              "description": "Provide information about your truck including type, make, model, and year."
+            },
+            {
+              "step": 2,
+              "title": "Submit Documents",
+              "description": "Provide your truck title, ID, and proof of income."
+            },
+            {
+              "step": 3,
+              "title": "Truck Evaluation",
+              "description": "We assess your truck's value to determine loan amount."
+            },
+            {
+              "step": 4,
+              "title": "Get Funded",
+              "description": "Receive your funds and keep using your truck."
+            }
+          ]
+        },
+        "benefits": {
+          "heading": "Benefits of Truck Title Loans",
+          "items": [
+            "Higher loan amounts for valuable trucks",
+            "Pickup trucks and commercial trucks qualify",
+            "Keep driving and working with your truck",
+            "Bad credit accepted",
+            "Fast approval and funding"
+          ]
+        },
+        "requirements": {
+          "heading": "What You Need",
+          "items": [
+            "Truck title in your name (lien-free)",
+            "Valid government ID",
+            "Proof of income",
+            "Truck in working condition"
+          ]
+        }
+      },
+
+      "faq": [
+        {
+          "question": "What types of trucks qualify for title loans?",
+          "answer": "Pickup trucks, commercial trucks, box trucks, and semi-trucks with clear titles all qualify for our truck title loan program."
+        },
+        {
+          "question": "Can I get a title loan on my work truck?",
+          "answer": "Yes, if you own the truck outright with a clear title. You can continue using it for work while repaying the loan."
+        }
+      ],
+
+      "relatedServices": ["car-title-loans", "rv-title-loans", "same-day-title-loans"],
+
+      "ctaSection": {
+        "heading": "Get Cash for Your Truck Title",
+        "subheading": "Apply now and keep driving while you access funds.",
+        "primaryCta": "Apply Now",
+        "secondaryCta": "Call Us"
+      },
+
+      "schema": {
+        "@type": "FinancialService",
+        "serviceType": "Truck Title Loans"
+      }
+    }
+  ],
+
+  "globalCtaOptions": {
+    "primary": [
+      "Apply Now - Get Cash Today",
+      "Get Started - Free Quote",
+      "Check Your Loan Options",
+      "Apply Online Now",
+      "Get Approved Today"
+    ],
+    "secondary": [
+      "Call Now",
+      "Talk to a Specialist",
+      "Request a Callback",
+      "Chat With Us"
+    ],
+    "ctaUrl": "/apply",
+    "ctaUrlNote": "YMYL/Lending niches use /apply (ApplyWizard with Salesforce iframe)"
+  },
+
+  "trustBadgeOptions": [
+    "Licensed State Lender",
+    "A+ BBB Rating",
+    "Same Day Funding",
+    "250,000+ Customers Served",
+    "No Hidden Fees",
+    "Keep Your Car",
+    "Bad Credit OK",
+    "Secure & Confidential",
+    "Member of Online Lenders Alliance (OLA)",
+    "15+ Years in Business"
+  ],
+
+  "commonFAQs": [
+    {
+      "question": "How much can I borrow with a title loan?",
+      "answer": "Loan amounts typically range from $1,000 to $50,000 for cars, depending on your vehicle's value. Motorcycles range from $500-$10,000, RVs from $2,500-$75,000."
+    },
+    {
+      "question": "Do I need good credit for a title loan?",
+      "answer": "No. Title loans are based on your vehicle's value and your ability to repay, not your credit score. Many customers with bad credit or no credit get approved."
+    },
+    {
+      "question": "How fast can I get my money?",
+      "answer": "Most customers receive their funds the same day they apply, especially if they complete the process before 2 PM on a business day."
+    },
+    {
+      "question": "Do I get to keep my car?",
+      "answer": "Yes! You keep driving your vehicle throughout the loan term. We only hold the title as collateral until the loan is fully repaid."
+    },
+    {
+      "question": "What documents do I need?",
+      "answer": "You'll need your vehicle title (lien-free), government-issued ID, proof of income, and proof of residence. Some states may require additional documentation."
+    },
+    {
+      "question": "Can I pay off my loan early?",
+      "answer": "Yes! We encourage early payoff and do not charge prepayment penalties. Paying off early can save you money on interest."
+    },
+    {
+      "question": "What happens if I can't make a payment?",
+      "answer": "Contact us immediately. We may be able to work out a modified payment plan. Non-payment could result in vehicle repossession."
+    },
+    {
+      "question": "Are title loans legal in my state?",
+      "answer": "Title loans are legal in 27 states. Check our state pages or contact us to confirm availability in your area."
+    }
+  ],
+
+  "legalDisclosures": [
+    "Loan approval subject to meeting lender's credit criteria including vehicle inspection and income verification.",
+    "Actual loan terms, amounts, and APR may vary based on vehicle value, income, and state regulations.",
+    "Minimum and maximum loan amounts vary by state. See your loan agreement for specific terms.",
+    "Failure to make required payments may result in repossession of your vehicle.",
+    "Title loans are intended for short-term financial needs and should not be considered a long-term financial solution.",
+    "High interest rates apply. APR may range from 35% to 200% depending on state regulations and loan terms.",
+    "Not available in all states. See state disclosures for availability and specific terms."
+  ],
+
+  "statesWhereAvailable": [
+    "Alabama", "Arizona", "California", "Delaware", "Florida", "Georgia", "Idaho",
+    "Illinois", "Kansas", "Kentucky", "Louisiana", "Minnesota", "Mississippi",
+    "Missouri", "Montana", "Nevada", "New Hampshire", "New Mexico", "Oregon",
+    "Rhode Island", "South Carolina", "South Dakota", "Tennessee", "Texas",
+    "Utah", "Virginia", "Wisconsin"
+  ]
+}

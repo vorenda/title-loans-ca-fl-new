@@ -1,0 +1,22 @@
+{
+  "projectPath": "/Users/valerazatler/Developer/nextjs-design test",
+  "businessName": "Direct Title Loans",
+  "serviceNiche": "Title Loans",
+  "states": ["California", "Florida"],
+  "cities": ["Los Angeles", "San Diego", "Miami", "Tampa"],
+  "ymyl": true,
+  "designPath": "/Users/valerazatler/Developer/nextjs-design test/design",
+  "locationsPath": "/Users/valerazatler/Developer/nextjs-design test/locations.json",
+  "serviceSchemaPath": "/Users/valerazatler/Developer/nextjs-design test/service-schema-template.json",
+  "stateCompliancePath": "/Users/valerazatler/Developer/nextjs-design test/state-compliance",
+  "cityPagesPath": "/Users/valerazatler/Developer/nextjs-design test/city-pages",
+  "buildSequence": [
+    "nextjs-core-builder",
+    "homepage-builder",
+    "service-pillar-builder",
+    "state-page-builder",
+    "city-page-builder",
+    "legal-pages-builder",
+    "lead-capture-builder"
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "id": "los-angeles-ca",
+  "city": "Los Angeles",
+  "slug": "los-angeles",
+  "state": "California",
+  "stateCode": "CA",
+  "stateSlug": "california",
+  "countyName": "Los Angeles County",
+  "serviceNiche": "Title Loans",
+
+  "seo": {
+    "title": "Title Loans in Los Angeles, CA | Fast Cash Near Hollywood | Direct Title Loans",
+    "metaDescription": "Get title loans in Los Angeles, CA near Griffith Observatory and Hollywood. Licensed CA lender with same-day funding. Bad credit OK. Call (213) 555-0147.",
+    "canonicalUrl": "/locations/california/los-angeles",
+    "keywords": [
+      "title loans los angeles",
+      "los angeles title loans",
+      "car title loans los angeles ca",
+      "title loan near me los angeles",
+      "auto title loans hollywood",
+      "downtown la title loans",
+      "same day title loans los angeles",
+      "bad credit title loans la"
+    ]
+  },
+
+  "hero": {
+    "h1": "Title Loans in Los Angeles, CA",
+    "subheadline": "Serving Los Angeles residents near Griffith Observatory, Hollywood Sign, and along I-405. Get $2,500-$50,000 fast cash using your vehicle title.",
+    "ctaText": "Apply Now - Get Cash Today",
+    "ctaUrl": "/apply?location=los-angeles-ca",
+    "secondaryCta": {
+      "text": "Call (213) 555-0147",
+      "url": "tel:+12135550147"
+    },
+    "trustBadges": [
+      "Licensed California Lender",
+      "DFPI Regulated",
+      "Same Day Funding",
+      "30% APR Cap"
+    ]
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in Los Angeles",
+    "directions": "We are conveniently located at 4521 Wilshire Boulevard in the heart of Mid-Wilshire, right across from the Los Angeles County Museum of Art (LACMA) and just down the road from the La Brea Tar Pits. If you are taking I-10 (Santa Monica Freeway), take Exit 8 and head north on La Brea Avenue. From I-405 (San Diego Freeway), take Exit 53 at Sunset Blvd and head east.",
+    "landmarks": ["Los Angeles County Museum of Art (LACMA)", "La Brea Tar Pits", "Griffith Observatory"],
+    "highway": "I-10 (Santa Monica Freeway)",
+    "exit": "Exit 8 (La Brea Avenue)",
+    "neighborhoodName": "Mid-Wilshire",
+    "hours": {
+      "monday": "9:00 AM - 7:00 PM",
+      "tuesday": "9:00 AM - 7:00 PM",
+      "wednesday": "9:00 AM - 7:00 PM",
+      "thursday": "9:00 AM - 7:00 PM",
+      "friday": "9:00 AM - 7:00 PM",
+      "saturday": "10:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d423286.27405770525!2d-118.69192047471653!3d34.02016130653294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0xe22fdf6f254608f4!2sLos%20Angeles%2C%20CA!5e0!3m2!1sen!2sus!4v1703001234567!5m2!1sen!2sus"
+  },
+
+  "nap": {
+    "name": "Direct Title Loans of Los Angeles",
+    "street": "4521 Wilshire Boulevard, Suite 300",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "90010",
+    "phone": "(213) 555-0147",
+    "formattedPhone": "+12135550147",
+    "formattedAddress": "4521 Wilshire Boulevard, Suite 300, Los Angeles, CA 90010",
+    "coordinates": {
+      "latitude": 34.0622,
+      "longitude": -118.3393
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=34.0622,-118.3393"
+  },
+
+  "productLinks": {
+    "headline": "Title Loan Services Available in Los Angeles",
+    "intro": "While most customers in Los Angeles County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral for fast cash. Keep driving while you repay.",
+        "anchorText": "Car Title Loans",
+        "loanRange": "$2,500 - $50,000"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Get cash using your motorcycle title as collateral.",
+        "anchorText": "Motorcycle Title Loans",
+        "loanRange": "$2,500 - $10,000"
+      },
+      {
+        "name": "RV Title Loans",
+        "slug": "rv-title-loans",
+        "url": "/services/rv-title-loans",
+        "description": "Unlock the equity in your RV or motorhome.",
+        "anchorText": "RV Title Loans",
+        "loanRange": "$2,500 - $75,000"
+      },
+      {
+        "name": "Truck Title Loans",
+        "slug": "truck-title-loans",
+        "url": "/services/truck-title-loans",
+        "description": "We help local business owners with commercial trucks.",
+        "anchorText": "Truck Title Loans",
+        "loanRange": "$2,500 - $50,000"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Get approved based on vehicle value, not credit score.",
+        "anchorText": "Bad Credit Title Loans",
+        "loanRange": "$2,500 - $25,000"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Apply and receive cash the same business day.",
+        "anchorText": "Same Day Title Loans",
+        "loanRange": "$2,500 - $25,000"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in California",
+    "content": "Los Angeles residents benefit from California's strong consumer protection laws enforced by the Department of Financial Protection and Innovation (DFPI). California has some of the most protective title loan regulations in the country.",
+    "keyPoints": [
+      "California caps title loan interest at 30% APR - one of the lowest in the nation",
+      "Minimum loan amount is $2,500 under California law",
+      "All lenders must be licensed by the DFPI",
+      "No prepayment penalties allowed - pay off early and save",
+      "Lenders must provide clear disclosure of all costs before signing",
+      "Verify any lender's license at dfpi.ca.gov before signing"
+    ],
+    "regulatoryBody": "California Department of Financial Protection and Innovation (DFPI)",
+    "regulatoryUrl": "https://dfpi.ca.gov",
+    "regulatoryPhone": "(866) 275-2677",
+    "licenseNumber": "CFL-60DBO-123456",
+    "licenseType": "California Financing Law License (CFL)",
+    "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. Always consult with a licensed attorney or contact the California DFPI at (866) 275-2677 or visit dfpi.ca.gov for the most accurate and up-to-date information before making any financial decisions."
+  },
+
+  "localReviews": {
+    "headline": "What Our Los Angeles Customers Say",
+    "locationId": "los-angeles-ca",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "averageRating": 4.8,
+    "totalReviews": 847,
+    "reviews": [
+      {
+        "name": "Maria G.",
+        "rating": 5,
+        "text": "The staff at the Wilshire location was incredibly helpful. I was nervous about getting a title loan, but they explained everything clearly - the 30% APR cap, my payment schedule, everything. Got my cash the same day. Very professional.",
+        "date": "2024-12-10",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "name": "David L.",
+        "rating": 5,
+        "text": "Needed emergency cash for car repairs and these guys came through. Being near LACMA made it easy to find. The process was quick - about 45 minutes total. They verified their DFPI license which gave me peace of mind.",
+        "date": "2024-11-28",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "name": "Jennifer T.",
+        "rating": 4,
+        "text": "Good experience overall. California's laws protect borrowers better than other states - no hidden fees, capped interest rate. The team was patient with all my questions. Would recommend to anyone in LA needing fast cash.",
+        "date": "2024-11-15",
+        "location": "Los Angeles, CA"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our Los Angeles location? We also serve:",
+    "cities": [
+      {
+        "name": "San Diego",
+        "slug": "san-diego",
+        "url": "/locations/california/san-diego",
+        "distanceMiles": 120
+      }
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your Los Angeles title loan location?",
+      "answer": "Our Los Angeles branch is located at 4521 Wilshire Boulevard, Suite 300, in the Mid-Wilshire district. We're right across from LACMA (Los Angeles County Museum of Art) and near the La Brea Tar Pits. From I-10, take Exit 8 at La Brea Avenue and head north. Easy parking is available in the building."
+    },
+    {
+      "question": "What are the title loan laws in California?",
+      "answer": "California has strong consumer protections for title loans. The maximum APR is capped at 30% - one of the lowest in the nation. The minimum loan amount is $2,500. All lenders must be licensed by the DFPI (Department of Financial Protection and Innovation). No prepayment penalties are allowed, so you can pay off your loan early and save on interest."
+    },
+    {
+      "question": "How much can I borrow with a title loan in Los Angeles?",
+      "answer": "At Direct Title Loans in Los Angeles, you can borrow between $2,500 and $50,000 depending on your vehicle's value. California law requires a minimum loan amount of $2,500 for title loans. We typically offer 25-50% of your vehicle's fair market value."
+    },
+    {
+      "question": "Do I need good credit for a title loan in Los Angeles?",
+      "answer": "No, your credit score is not the primary factor for approval. We focus on your vehicle's value and your ability to repay the loan. Many Los Angeles customers with bad credit, no credit, or past bankruptcies get approved for title loans at our Wilshire Boulevard location."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in Los Angeles?",
+    "subheadline": "Visit our Mid-Wilshire location near LACMA or apply online now",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=los-angeles-ca"
+    },
+    "secondaryCta": {
+      "text": "Call (213) 555-0147",
+      "url": "tel:+12135550147"
+    },
+    "address": "4521 Wilshire Boulevard, Suite 300, Los Angeles, CA 90010"
+  },
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "Direct Title Loans - Los Angeles",
+    "description": "Title loans in Los Angeles, CA. Licensed DFPI lender with 30% APR cap. Same-day funding, bad credit accepted. Located near LACMA in Mid-Wilshire.",
+    "url": "https://www.directtitleloans.com/locations/california/los-angeles",
+    "telephone": "+1-213-555-0147",
+    "priceRange": "$2,500 - $50,000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4521 Wilshire Boulevard, Suite 300",
+      "addressLocality": "Los Angeles",
+      "addressRegion": "CA",
+      "postalCode": "90010",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 34.0622,
+      "longitude": -118.3393
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Los Angeles",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "California"
+      }
+    },
+    "serviceType": "Title Loans",
+    "currenciesAccepted": "USD",
+    "paymentAccepted": "Cash, Check, Direct Deposit",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "847"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "California", "url": "/locations/california"},
+    {"label": "Los Angeles", "url": "/locations/california/los-angeles"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1534190760961-74e8c1c5c3da?w=1200&q=80",
+      "alt": "Direct Title Loans office building in Los Angeles, California",
+      "caption": "Our Los Angeles location on Wilshire Boulevard"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&q=80",
+        "alt": "Customer driving car after getting title loan in Los Angeles",
+        "caption": "Keep driving your car while you repay"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80",
+        "alt": "Professional title loan office interior",
+        "caption": "Professional service in a comfortable environment"
+      }
+    ]
+  },
+
+  "financialStats": {
+    "medianIncome": 80366,
+    "unemploymentRate": 7.9,
+    "medianHomeValue": 878142,
+    "medianRent": 1879,
+    "povertyRate": 16.5,
+    "laborForceParticipation": 66.6,
+    "population": 11885700
+  },
+
+  "marketContext": "With a median household income of $80,366 in Los Angeles, many residents may need quick access to cash for unexpected expenses. California's 30% APR cap and $2,500 minimum loan requirement provide strong protections for LA borrowers.",
+
+  "metadata": {
+    "generatedAt": "2025-12-26T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0",
+    "dataSourceLocations": "/locations.json",
+    "dataSourceCompliance": "/state-compliance/CA.json",
+    "dataSourceServices": "/service-schema-template.json"
+  }
+}

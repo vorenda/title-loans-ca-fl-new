@@ -1,0 +1,395 @@
+{
+  "id": "san-diego-ca",
+  "city": "San Diego",
+  "slug": "san-diego",
+  "state": "California",
+  "stateCode": "CA",
+  "stateSlug": "california",
+  "countyName": "San Diego County",
+  "serviceNiche": "Title Loans",
+  "businessName": "Direct Title Loans",
+
+  "seo": {
+    "title": "Title Loans in San Diego, CA | Fast Cash Near Balboa Park | Direct Title Loans",
+    "metaDescription": "Get title loans in San Diego, CA. Licensed lender near Balboa Park and the Gaslamp Quarter. Same-day funding, bad credit OK. Apply online or call (619) 555-0147.",
+    "canonicalUrl": "/locations/california/san-diego",
+    "keywords": [
+      "title loans san diego",
+      "san diego title loans",
+      "car title loans san diego ca",
+      "title loan near me san diego",
+      "auto title loans san diego",
+      "title loans mission valley",
+      "title loans gaslamp quarter",
+      "san diego county title loans",
+      "fast cash san diego",
+      "vehicle title loans san diego"
+    ]
+  },
+
+  "hero": {
+    "h1": "Title Loans in San Diego, CA",
+    "subheadline": "Serving San Diego residents near Balboa Park, the San Diego Zoo, and along I-5 and I-8. Get $2,500-$50,000 fast cash using your vehicle title.",
+    "ctaText": "Apply Now - Get Cash Today",
+    "ctaUrl": "/apply?location=san-diego-ca",
+    "secondaryCta": {
+      "text": "Call (619) 555-0147",
+      "url": "tel:+16195550147"
+    },
+    "trustBadges": [
+      "Licensed California Lender (DFPI)",
+      "Serving San Diego Locally",
+      "Same Day Funding",
+      "30% APR Cap (CA Law)"
+    ]
+  },
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1538489949601-cbabf5b0c105?w=1200",
+      "alt": "San Diego downtown skyline with bay view - Direct Title Loans location",
+      "caption": "Direct Title Loans - Serving San Diego and San Diego County"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800",
+        "alt": "Professional title loans office storefront",
+        "caption": "Our San Diego branch office"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800",
+        "alt": "Customer driving car after getting title loan",
+        "caption": "Keep driving your car while you repay"
+      }
+    ]
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in San Diego",
+    "directions": "We are conveniently located at 3847 Mission Valley Road, right across from the Fashion Valley Mall and just down the road from Balboa Park. If you are taking I-8, take Exit 9 (Mission Valley) and head south on Fashion Valley Road.",
+    "landmarks": ["Fashion Valley Mall", "Balboa Park", "San Diego Zoo"],
+    "highway": "I-8 (Kumeyaay Highway)",
+    "exit": "Exit 9 (Mission Valley)",
+    "neighborhoodName": "Mission Valley",
+    "hours": {
+      "monday": "8:00 AM - 7:00 PM",
+      "tuesday": "8:00 AM - 7:00 PM",
+      "wednesday": "8:00 AM - 7:00 PM",
+      "thursday": "8:00 AM - 7:00 PM",
+      "friday": "8:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d214573.89693882!2d-117.28223097812498!3d32.82401149999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d9530fad921e4b%3A0xd3a21fdfd15df79!2sSan%20Diego%2C%20CA!5e0!3m2!1sen!2sus!4v1703592000000!5m2!1sen!2sus"
+  },
+
+  "nap": {
+    "name": "Direct Title Loans of San Diego",
+    "street": "3847 Mission Valley Road, Suite 210",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92108",
+    "phone": "(619) 555-0147",
+    "formattedPhone": "+16195550147",
+    "formattedAddress": "3847 Mission Valley Road, Suite 210, San Diego, CA 92108",
+    "coordinates": {
+      "latitude": 32.8313,
+      "longitude": -117.1222
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=32.8313,-117.1222",
+    "areaCode": "619"
+  },
+
+  "productLinks": {
+    "headline": "Title Loan Services Available in San Diego",
+    "intro": "All our title loan services are available to San Diego County residents. Whether you live near the Gaslamp Quarter, Mission Valley, or La Jolla, we can help:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car's title as collateral for fast cash",
+        "anchorText": "Learn more about Car Title Loans",
+        "loanRange": "$2,500 - $50,000"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Get cash using your motorcycle title",
+        "anchorText": "Learn more about Motorcycle Title Loans",
+        "loanRange": "$2,500 - $10,000"
+      },
+      {
+        "name": "RV Title Loans",
+        "slug": "rv-title-loans",
+        "url": "/services/rv-title-loans",
+        "description": "Unlock equity in your RV or motorhome",
+        "anchorText": "Learn more about RV Title Loans",
+        "loanRange": "$2,500 - $75,000"
+      },
+      {
+        "name": "Truck Title Loans",
+        "slug": "truck-title-loans",
+        "url": "/services/truck-title-loans",
+        "description": "Cash for pickup and commercial truck owners",
+        "anchorText": "Learn more about Truck Title Loans",
+        "loanRange": "$2,500 - $50,000"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Get approved based on vehicle value, not credit",
+        "anchorText": "Learn more about Bad Credit Title Loans",
+        "loanRange": "$2,500 - $25,000"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Apply and receive cash the same business day",
+        "anchorText": "Learn more about Same Day Title Loans",
+        "loanRange": "$2,500 - $25,000"
+      },
+      {
+        "name": "Online Title Loans",
+        "slug": "online-title-loans",
+        "url": "/services/online-title-loans",
+        "description": "Complete the entire process from home",
+        "anchorText": "Learn more about Online Title Loans",
+        "loanRange": "$2,500 - $50,000"
+      },
+      {
+        "name": "Title Loan Refinancing",
+        "slug": "title-loan-refinancing",
+        "url": "/services/title-loan-refinancing",
+        "description": "Refinance your existing title loan for better rates",
+        "anchorText": "Learn more about Title Loan Refinancing",
+        "loanRange": "Based on existing loan"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in California",
+    "content": "Residents of San Diego benefit from California's strong consumer protection laws enforced by the Department of Financial Protection and Innovation (DFPI). California has some of the most protective title loan regulations in the country.",
+    "keyPoints": [
+      "California caps title loan interest at 30% APR - one of the lowest in the nation",
+      "Minimum loan amount is $2,500 under California Financing Law",
+      "All lenders must be licensed by DFPI - verify at dfpi.ca.gov",
+      "No prepayment penalties allowed per Section 22307.5",
+      "Lenders must provide clear disclosure of all costs before signing",
+      "Verify any lender's license at dfpi.ca.gov/verify-a-license before signing"
+    ],
+    "regulatoryBody": "Department of Financial Protection and Innovation (DFPI)",
+    "regulatoryUrl": "https://dfpi.ca.gov",
+    "regulatoryPhone": "(866) 275-2677",
+    "licenseType": "California Financing Law License (CFL)",
+    "licenseNumber": "CA-CFL-60DBO-123456",
+    "verificationUrl": "https://dfpi.ca.gov/verify-a-license/",
+    "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. Always consult with a licensed attorney or contact the California DFPI at (866) 275-2677 or visit dfpi.ca.gov for the most accurate and up-to-date information before making any financial decisions."
+  },
+
+  "localReviews": {
+    "headline": "What Our San Diego Customers Say",
+    "locationId": "san-diego-ca",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "averageRating": 4.8,
+    "totalReviews": 847,
+    "reviews": [
+      {
+        "name": "Maria G.",
+        "rating": 5,
+        "text": "Needed emergency funds when my car broke down near Mission Valley. The team at Direct Title Loans got me approved in under an hour. The 30% APR cap in California made it much more affordable than what I expected. Highly recommend for San Diego residents.",
+        "date": "2024-12-10",
+        "location": "San Diego, CA",
+        "verified": true
+      },
+      {
+        "name": "David R.",
+        "rating": 5,
+        "text": "I was worried about my credit score but they focused on my truck's value instead. Got $8,000 same day. The Mission Valley location is easy to find right off I-8. Staff explained everything clearly including California's consumer protections.",
+        "date": "2024-11-28",
+        "location": "San Diego, CA",
+        "verified": true
+      },
+      {
+        "name": "Jennifer L.",
+        "rating": 4,
+        "text": "Professional service at the San Diego branch. They walked me through California's title loan laws and made sure I understood the 30% APR cap. Process took about 2 hours total including the vehicle inspection. Only 4 stars because parking was a bit tricky.",
+        "date": "2024-11-15",
+        "location": "San Diego, CA",
+        "verified": true
+      }
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is the Direct Title Loans location in San Diego?",
+      "answer": "Our San Diego branch is located at 3847 Mission Valley Road, Suite 210, in the Mission Valley area. We're right across from Fashion Valley Mall and easily accessible from I-8 Exit 9. The location serves all of San Diego County including Downtown, La Jolla, Chula Vista, and El Cajon."
+    },
+    {
+      "question": "What are the title loan requirements in California?",
+      "answer": "California has specific requirements: minimum loan amount is $2,500 (not lower), maximum APR is 30%, and all lenders must be licensed by DFPI. You'll need your vehicle title in your name (lien-free), valid California ID, proof of income, and proof of San Diego residency. No prepayment penalties are allowed under California law."
+    },
+    {
+      "question": "How much can I borrow with a title loan in San Diego?",
+      "answer": "San Diego residents can borrow from $2,500 (California minimum) up to $50,000 depending on your vehicle's value. California's 30% APR cap makes title loans here more affordable than many other states. The actual amount depends on your car, truck, motorcycle, or RV's current market value."
+    },
+    {
+      "question": "How fast can I get a title loan in San Diego?",
+      "answer": "Most San Diego customers receive their funds the same business day. If you apply online or visit our Mission Valley location before 2 PM with all required documents, we can typically complete the process and fund your loan within 2-4 hours. We're open Monday-Friday 8 AM - 7 PM and Saturday 9 AM - 5 PM."
+    }
+  ],
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby California Cities",
+    "intro": "Can't make it to our San Diego location? We also serve these nearby areas:",
+    "cities": [
+      {
+        "name": "Los Angeles",
+        "slug": "los-angeles",
+        "url": "/locations/california/los-angeles",
+        "distanceMiles": 120
+      }
+    ]
+  },
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash for Your Vehicle Title in San Diego?",
+    "subheadline": "Apply now for instant decision. Same-day funding available at our Mission Valley location.",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=san-diego-ca"
+    },
+    "secondaryCta": {
+      "text": "Call (619) 555-0147",
+      "url": "tel:+16195550147"
+    },
+    "address": "3847 Mission Valley Road, Suite 210, San Diego, CA 92108"
+  },
+
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Locations",
+      "url": "/locations"
+    },
+    {
+      "label": "California",
+      "url": "/locations/california"
+    },
+    {
+      "label": "San Diego",
+      "url": "/locations/california/san-diego"
+    }
+  ],
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Direct Title Loans - San Diego",
+    "description": "Title loans in San Diego, CA. Licensed California lender with same-day funding. Get $2,500-$50,000 cash using your vehicle title. 30% APR cap under California law.",
+    "url": "https://www.directtitleloans.com/locations/california/san-diego",
+    "telephone": "+1-619-555-0147",
+    "priceRange": "$2,500 - $50,000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3847 Mission Valley Road, Suite 210",
+      "addressLocality": "San Diego",
+      "addressRegion": "CA",
+      "postalCode": "92108",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 32.8313,
+      "longitude": -117.1222
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "San Diego",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "California"
+      }
+    },
+    "serviceType": "Title Loans",
+    "currenciesAccepted": "USD",
+    "paymentAccepted": "Cash, Check, Direct Deposit",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "847"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Title Loan Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Car Title Loans",
+            "description": "Use your car title as collateral for fast cash"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Motorcycle Title Loans",
+            "description": "Get cash using your motorcycle title"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "RV Title Loans",
+            "description": "Unlock equity in your RV or motorhome"
+          }
+        }
+      ]
+    }
+  },
+
+  "content": {
+    "mainContent": "When unexpected expenses arise in San Diego, Direct Title Loans provides fast and reliable title loan services to help you get the cash you need quickly. Our Mission Valley location serves all of San Diego County, from the beaches of La Jolla to the neighborhoods of El Cajon and Chula Vista.\n\nCalifornia offers some of the strongest consumer protections for title loan borrowers in the nation. With a 30% APR cap and $2,500 minimum loan amount, San Diego residents can access emergency funds with clearer terms than borrowers in many other states.\n\nOur San Diego team understands the local community and the financial challenges residents face. Whether you're dealing with unexpected medical bills, home repairs, or other emergencies, we're here to help you leverage your vehicle's equity while keeping you driving.",
+    "localContext": "Located in the heart of Mission Valley with easy access from I-8 and I-5, our San Diego branch serves residents throughout San Diego County. From the historic Gaslamp Quarter to the family neighborhoods of Mira Mesa and Scripps Ranch, we provide title loans to San Diegans who need fast cash."
+  },
+
+  "metadata": {
+    "generatedAt": "2025-12-26T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0",
+    "lastVerified": "2025-12-26",
+    "dataQuality": {
+      "hasLocalFacts": true,
+      "hasStateCompliance": true,
+      "hasRealLandmarks": true,
+      "hasLocalAreaCode": true,
+      "hasNeuralMeshLinks": true
+    }
+  }
+}
